@@ -1,0 +1,16 @@
+.iconcap{
+  width: 100%;
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+
+}
+
+
+.capsec > p{
+  margin-top: 10px;
+  color : #fff;
+}

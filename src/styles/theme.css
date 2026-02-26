@@ -1,0 +1,154 @@
+:root {
+  --neutral-canvas: hsl(0, 0%, 97%);
+  --neutral-background: hsl(0, 0%, 99%);
+  --neutral-background: hsl(0, 0%, 19%);
+  --neutral-surface: hsl(0, 0%, 97%);
+  --neutral-subtle: hsl(0, 0%, 95%);
+  --neutral-contrast: hsl(0, 0%, 85%);
+  --neutral-field: hsl(0, 0%, 85%);
+  --neutral-text-subtle: hsl(0, 0%, 44%);
+  --neutral-text-main: hsl(0, 0%, 25%);
+  --neutral-text-contrast: hsl(0, 0%, 6%);
+
+  --primary-subtle: hsl(37, 88%, 83%);
+  --primary-main: hsl(36, 88%, 67%);
+  --primary-contrast: hsl(30, 86%, 53%);
+  --primary-on-subtle: hsl(33, 13%, 17%);
+  --primary-on-main: hsl(33, 13%, 17%);
+  --primary-on-contrast: hsl(33, 13%, 17%);
+
+  --secondary-subtle: hsl(25, 5%, 45%);
+  --secondary-main: hsl(12, 6%, 15%);
+  --secondary-contrast: hsl(12, 6%, 15%);
+  --secondary-on-subtle: hsl(0, 0%, 98%);
+  --secondary-on-main: hsl(0, 0%, 98%);
+  --secondary-on-contrast: hsl(0, 0%, 98%);
+
+  --accent-subtle: hsl(175, 100%, 89%);
+  --accent-main: hsl(182, 97%, 23%);
+  --accent-contrast: hsl(182, 97%, 23%);
+  --accent-on-subtle: hsl(185, 100%, 10%);
+  --accent-on-main: hsl(176, 88%, 97%);
+  --accent-on-contrast: hsl(176, 88%, 97%);
+
+  --info-subtle: hsl(185, 96%, 90%);
+  --info-main: hsl(188, 86%, 53%);
+  --info-contrast: hsl(193, 82%, 31%);
+  --info-on-subtle: hsl(197, 79%, 15%);
+  --info-on-main: hsl(197, 79%, 15%);
+  --info-on-contrast: hsl(185, 96%, 90%);
+
+  --warn-subtle: hsl(32, 100%, 83%);
+  --warn-main: hsl(32, 100%, 51%);
+  --warn-contrast: hsl(17, 88%, 40%);
+  --warn-on-subtle: hsl(13, 81%, 15%);
+  --warn-on-main: hsl(13, 81%, 15%);
+  --warn-on-contrast: hsl(34, 100%, 92%);
+
+  --success-subtle: hsl(141, 79%, 85%);
+  --success-main: hsl(142, 71%, 45%);
+  --success-contrast: hsl(142, 72%, 29%);
+  --success-on-subtle: hsl(145, 80%, 10%);
+  --success-on-main: hsl(141, 84%, 93%);
+  --success-on-contrast: hsl(141, 84%, 93%);
+
+  --danger-subtle: hsl(0, 100%, 89%);
+  --danger-main: hsl(357, 96%, 58%);
+  --danger-contrast: hsl(0, 74%, 42%);
+  --danger-on-subtle: hsl(359, 79%, 15%);
+  --danger-on-main: hsl(0, 86%, 97%);
+  --danger-on-contrast: hsl(0, 86%, 97%);
+
+  --positive-subtle: hsl(141, 79%, 85%);
+  --positive-main: hsl(142, 71%, 45%);
+  --positive-contrast: hsl(142, 72%, 29%);
+  --positive-on-subtle: hsl(145, 80%, 10%);
+  --positive-on-main: hsl(141, 84%, 93%);
+  --positive-on-contrast: hsl(141, 84%, 93%);
+
+  --negative-subtle: hsl(0, 100%, 89%);
+  --negative-main: hsl(357, 96%, 58%);
+  --negative-contrast: hsl(0, 74%, 42%);
+  --negative-on-subtle: hsl(359, 79%, 15%);
+  --negative-on-main: hsl(0, 86%, 97%);
+  --negative-on-contrast: hsl(0, 86%, 97%);
+
+  --shadow-input:
+    0px 1px 2px 0px inset rgba(0, 0, 0, 0.25),
+    0px -1px 0px 0px inset rgb(255, 255, 255, 0.1);
+}
+
+[data-theme='dark'] {
+  --neutral-canvas: hsl(240, 2%, 12%);
+  --neutral-background: hsl(240, 3%, 15%);
+  --neutral-surface: hsl(240, 2%, 16%);
+  --neutral-subtle: hsl(240, 2%, 17%);
+  --neutral-contrast: hsl(240, 3%, 21%);
+  --neutral-field: hsl(240, 2%, 12%);
+  --neutral-text-subtle: hsl(0, 0%, 56%);
+  --neutral-text-main: hsl(0, 0%, 78%);
+  --neutral-text-contrast: hsl(0, 0%, 99%);
+
+  --primary-subtle: hsl(32, 87%, 61%);
+  --primary-main: hsl(36, 88%, 67%);
+  --primary-contrast: hsl(36, 88%, 67%);
+  --primary-on-subtle: hsl(33, 13%, 17%);
+  --primary-on-main: hsl(33, 13%, 17%);
+  --primary-on-contrast: hsl(33, 13%, 17%);
+
+  --secondary-subtle: hsl(25, 5%, 45%);
+  --secondary-main: hsl(60, 5%, 96%);
+  --secondary-contrast: hsl(60, 5%, 96%);
+  --secondary-on-subtle: hsl(0, 0%, 98%);
+  --secondary-on-main: hsl(12, 6%, 15%);
+  --secondary-on-contrast: hsl(12, 6%, 15%);
+
+  --accent-subtle: hsl(182, 97%, 23%);
+  --accent-main: hsl(182, 97%, 23%);
+  --accent-contrast: hsl(182, 98%, 33%);
+  --accent-on-subtle: hsl(176, 88%, 97%);
+  --accent-on-main: hsl(176, 88%, 97%);
+  --accent-on-contrast: hsl(185, 100%, 10%);
+
+  --info-subtle: hsl(193, 82%, 31%);
+  --info-main: hsl(188, 86%, 53%);
+  --info-contrast: hsl(189, 94%, 43%);
+  --info-on-subtle: hsl(185, 96%, 90%);
+  --info-on-main: hsl(197, 79%, 15%);
+  --info-on-contrast: hsl(197, 79%, 15%);
+
+  --warn-subtle: hsl(17, 88%, 40%);
+  --warn-main: hsl(32, 100%, 51%);
+  --warn-contrast: hsl(32, 100%, 51%);
+  --warn-on-subtle: hsl(34, 100%, 92%);
+  --warn-on-main: hsl(13, 81%, 15%);
+  --warn-on-contrast: hsl(13, 81%, 15%);
+
+  --success-subtle: hsl(144, 61%, 20%);
+  --success-main: hsl(142, 76%, 36%);
+  --success-contrast: hsl(142, 71%, 45%);
+  --success-on-subtle: hsl(141, 84%, 93%);
+  --success-on-main: hsl(141, 84%, 93%);
+  --success-on-contrast: hsl(141, 84%, 93%);
+
+  --danger-subtle: hsl(0, 63%, 31%);
+  --danger-main: hsl(0, 72%, 51%);
+  --danger-contrast: hsl(0, 84%, 60%);
+  --danger-on-subtle: hsl(0, 86%, 97%);
+  --danger-on-main: hsl(0, 86%, 97%);
+  --danger-on-contrast: hsl(0, 86%, 97%);
+
+  --positive-subtle: hsl(144, 61%, 20%);
+  --positive-main: hsl(142, 76%, 36%);
+  --positive-contrast: hsl(142, 71%, 45%);
+  --positive-on-subtle: hsl(141, 84%, 93%);
+  --positive-on-main: hsl(141, 84%, 93%);
+  --positive-on-contrast: hsl(141, 84%, 93%);
+
+  --negative-subtle: hsl(0, 63%, 31%);
+  --negative-main: hsl(0, 72%, 51%);
+  --negative-contrast: hsl(0, 84%, 60%);
+  --negative-on-subtle: hsl(0, 86%, 97%);
+  --negative-on-main: hsl(0, 86%, 97%);
+  --negative-on-contrast: hsl(0, 86%, 97%);
+}

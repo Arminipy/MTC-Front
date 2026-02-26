@@ -1,0 +1,40 @@
+.videoFrame{
+  width: 360px;
+  height: 300px;
+  background-color: rgba(0, 0, 0, .18);
+  border-radius: 16px;
+  display: flex;
+  position: relative;
+  margin: 2rem auto;
+}
+
+.thubmnail{
+  width: 360px;
+  height: 300px;
+  background-color: rgba(0, 0, 0, .18);
+  border-radius: 16px;
+  display: flex;
+}
+
+.video{
+  width: 360px;
+  height: 300px;
+}
+
+.hide{
+  pointer-events: none;
+  opacity: 0;
+}
+
+.show{
+  opacity: 1;
+}
+
+.videoBtn{
+  position: absolute;
+  top: 38%;
+  right: 40%;
+  background-color: #fff;
+  border-radius: 50px;
+  cursor: pointer;
+}

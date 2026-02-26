@@ -1,0 +1,13 @@
+.carousel{
+  width: 100%;
+  display: flex;
+}
+
+.viewport{
+  display: flex;
+}
+
+
+.container{
+  display: flex;
+}

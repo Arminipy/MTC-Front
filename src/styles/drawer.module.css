@@ -1,0 +1,134 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: transparent; /* کاملاً نامرئی */
+  z-index: 9998;
+}
+
+.content{
+  position: fixed;
+  inset: 0;
+  width: 273px;
+  height: 100vh;
+  z-index: 9998;
+
+}
+
+.menu{
+  width: 100%;
+  height: 100%;
+  background-color: #09090980;
+  backdrop-filter: blur(12px);
+}
+
+.logo{
+  width: 100%;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.line{
+  width: 70%;
+  height: 1px;
+  background-color: #fff;
+  margin: 0 auto;
+}
+
+.productLinks{
+  width: 100%;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.productItems{
+  width: 200px;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.simpleMenu{
+  width: 100%;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.item{
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.phones{
+  width: 100%;
+  height: 125px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.phone{
+  width: 70px;
+  height: 70px;
+  margin-right: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.phone > p{
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.socialMedia{
+  width: 100%;
+  height: 125px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.txt{
+  height: 20px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #fff;
+}
+
+.social{
+  width: 100%;
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.iconBox{
+    width: 100px;
+    height: 80px;
+    margin-right: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.iconBox > a > p{
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}

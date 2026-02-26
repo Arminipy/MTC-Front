@@ -1,0 +1,26 @@
+.txtBox{
+  margin: 2rem auto;
+  width: 358px;
+  min-height: 128px;
+  border-radius: 16px;
+  padding: 16px 24px;
+  background-color: rgba(0, 0, 0, .18);
+}
+
+.txtBox > h1{
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.txtBox > p{
+  font-size: 16px;
+  text-align: justify;
+  margin-top: 12px;
+  color: #fff;
+  font-weight: 300;
+}
+
+.colorFullText{
+ color: #17C7B7; 
+}

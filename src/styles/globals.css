@@ -1,0 +1,63 @@
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: var(--neutral-contrast) var(--neutral-subtle);
+  }
+
+  body {
+    background-color: var(--neutral-background);
+    color: var(--neutral-text-main);
+    font-size: 1rem;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.5rem;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: 'ss01';
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-name: none;
+    mix-blend-mode: normal;
+  }
+
+  @keyframes rotation {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+}
+
+@layer components {
+  /* SPINNER */
+
+  .spinner {
+    width: 48px;
+    height: 48px;
+    border: 3px solid var(--theme-ui-contrast);
+    border-radius: 50%;
+    display: inline-block;
+    position: relative;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+  }
+
+  .spinner::after {
+    content: '';
+    box-sizing: border-box;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 3px solid;
+    border-color: var(--theme-primary) transparent;
+  }
+}

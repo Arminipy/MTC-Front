@@ -1,0 +1,36 @@
+.aboutSection{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 4rem;
+}
+.textBox{
+  width: 342px;
+  min-height: 500px;
+  background-color: rgba(0, 0, 0, .18);
+  border-radius: 16px;
+  padding: 16px 24px 16px 32px;
+}
+
+.textBox > h1{
+  color: #fff;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.textBox > p{
+  color: #fff;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 32px;
+  text-align: justify;
+}
+
+.textBox > p > span{
+  color: #17C7B7;
+}
+
+.logo{
+  padding: 5rem 0;
+}

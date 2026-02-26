@@ -1,0 +1,97 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+@theme inline {
+  --color-*: initial;
+
+  --font-sans: var(--font-vazir);
+
+  --color-neutral-canvas: var(--neutral-canvas);
+  --color-neutral-background: var(--neutral-background);
+  --color-neutral-surface: var(--neutral-surface);
+  --color-neutral-subtle: var(--neutral-subtle);
+  --color-neutral-contrast: var(--neutral-contrast);
+  --color-neutral-field: var(--neutral-field);
+  --color-neutral-text-subtle: var(--neutral-text-subtle);
+  --color-neutral-text-main: var(--neutral-text-main);
+  --color-neutral-text-contrast: var(--neutral-text-contrast);
+
+  --color-primary-subtle: var(--primary-subtle);
+  --color-primary-main: var(--primary-main);
+  --color-primary-contrast: var(--primary-contrast);
+  --color-primary-on-subtle: var(--primary-on-subtle);
+  --color-primary-on-main: var(--primary-on-main);
+  --color-primary-on-contrast: var(--primary-on-contrast);
+
+  --color-secondary-subtle: var(--secondary-subtle);
+  --color-secondary-main: var(--secondary-main);
+  --color-secondary-contrast: var(--secondary-contrast);
+  --color-secondary-on-subtle: var(--secondary-on-subtle);
+  --color-secondary-on-main: var(--secondary-on-main);
+  --color-secondary-on-contrast: var(--secondary-on-contrast);
+
+  --color-accent-subtle: var(--accent-subtle);
+  --color-accent-main: var(--accent-main);
+  --color-accent-contrast: var(--accent-contrast);
+  --color-accent-on-subtle: var(--accent-on-subtle);
+  --color-accent-on-main: var(--accent-on-main);
+  --color-accent-on-contrast: var(--accent-on-contrast);
+
+  --color-info-subtle: var(--info-subtle);
+  --color-info-main: var(--info-main);
+  --color-info-contrast: var(--info-contrast);
+  --color-info-on-subtle: var(--info-on-subtle);
+  --color-info-on-main: var(--info-on-main);
+  --color-info-on-contrast: var(--info-on-contrast);
+
+  --color-warn-subtle: var(--warn-subtle);
+  --color-warn-main: var(--warn-main);
+  --color-warn-contrast: var(--warn-contrast);
+  --color-warn-on-subtle: var(--warn-on-subtle);
+  --color-warn-on-main: var(--warn-on-main);
+  --color-warn-on-contrast: var(--warn-on-contrast);
+
+  --color-success-subtle: var(--success-subtle);
+  --color-success-main: var(--success-main);
+  --color-success-contrast: var(--success-contrast);
+  --color-success-on-subtle: var(--success-on-subtle);
+  --color-success-on-main: var(--success-on-main);
+  --color-success-on-contrast: var(--success-on-contrast);
+
+  --color-danger-subtle: var(--danger-subtle);
+  --color-danger-main: var(--danger-main);
+  --color-danger-contrast: var(--danger-contrast);
+  --color-danger-on-subtle: var(--danger-on-subtle);
+  --color-danger-on-main: var(--danger-on-main);
+  --color-danger-on-contrast: var(--danger-on-contrast);
+
+  --color-positive-subtle: var(--positive-subtle);
+  --color-positive-main: var(--positive-main);
+  --color-positive-contrast: var(--positive-contrast);
+  --color-positive-on-subtle: var(--positive-on-subtle);
+  --color-positive-on-main: var(--positive-on-main);
+  --color-positive-on-contrast: var(--positive-on-contrast);
+
+  --color-negative-subtle: var(--negative-subtle);
+  --color-negative-main: var(--negative-main);
+  --color-negative-contrast: var(--negative-contrast);
+  --color-negative-on-subtle: var(--negative-on-subtle);
+  --color-negative-on-main: var(--negative-on-main);
+  --color-negative-on-contrast: var(--negative-on-contrast);
+
+  --animate-caret-blink: caret-blink 1.25s ease-out infinite;
+
+  @keyframes caret-blink {
+    0%,
+    70%,
+    100% {
+      opacity: 1;
+    }
+    20%,
+    50% {
+      opacity: 0;
+    }
+  }
+}
